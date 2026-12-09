@@ -1,15 +1,19 @@
-import './App.css'
+
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+
+import Layout from './components/Layout';
+import Home from '../src/pages/Home.tsx';
 
 function App() {
-
-
   return (
-    <>
-      <section id="center">
-        <p>Hello World</p>
-      </section>
-    </>
-  )
+    <BrowserRouter>
+      <Routes>
+        <Route element={<Layout />}>
+          <Route path="/" element={<Home />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
+  );
 }
 
-export default App
+export default App;
