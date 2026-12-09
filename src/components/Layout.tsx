@@ -7,7 +7,9 @@ function Layout() {
   const [expanded, setExpanded] = useState(false);
 
   return (
-    <>
+    <div className="site-layout">
+
+      {/* Navigation */}
       <Navbar
         bg="dark"
         variant="dark"
@@ -43,18 +45,23 @@ function Layout() {
         </Container>
       </Navbar>
 
-      <main className="flex-grow-1">
-        <Outlet />
+      {/* Global page body */}
+      <main className="site-body">
+        <Container>
+          <Outlet />
+        </Container>
       </main>
 
+      {/* Footer */}
       <footer className="bg-dark text-light py-3 mt-auto">
         <Container className="text-center">
           <small>
-            © {new Date().getFullYear()} Słownik | English–Polish Dictionary
+            {new Date().getFullYear()} Słownik | English-Polish Dictionary
           </small>
         </Container>
       </footer>
-    </>
+
+    </div>
   );
 }
 
