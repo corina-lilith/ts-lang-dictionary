@@ -1,4 +1,3 @@
-
 import '../App.css';
 import { Card, Row, Col } from 'react-bootstrap';
 import colours from '../data/colours.json';
@@ -15,7 +14,7 @@ function Home() {
               xs={12}
               sm={6}
               md={4}
-              lg={3}
+              lg={4}
               className="mb-4"
             >
               <Card className="h-100">
@@ -23,7 +22,6 @@ function Home() {
                   variant="top"
                   src={colour.image}
                 />
-
                 <Card.Body>
                   <Card.Title>{colour.english}</Card.Title>
                   <Card.Text>{colour.polish}</Card.Text>

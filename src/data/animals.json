@@ -1,0 +1,107 @@
+[
+  {
+    "english": "Ant",
+    "polish": "Mrówka",
+    "image": "/animals/ant.png"
+  },
+  {
+    "english": "Bear",
+    "polish": "Niedźwiedź",
+    "image": "/animals/bear.png"
+  },
+  {
+    "english": "Bee",
+    "polish": "Pszczoła",
+    "image": "/animals/bee.png"
+  },
+  {
+    "english": "Bird",
+    "polish": "Ptak",
+    "image": "/animals/bird.png"
+  },
+  {
+    "english": "Butterfly",
+    "polish": "Motyl",
+    "image": "/animals/butterfly.png"
+  },
+  {
+    "english": "Camel",
+    "polish": "Wielbłąd",
+    "image": "/animals/camel.png"
+  },
+  {
+    "english": "Cat",
+    "polish": "Kot",
+    "image": "/animals/cat.png"
+  },
+  {
+    "english": "Cow",
+    "polish": "Krowa",
+    "image": "/animals/cow.png"
+  },
+  {
+    "english": "Dog",
+    "polish": "Pies",
+    "image": "/animals/dog.png"
+  },
+  {
+    "english": "Fish",
+    "polish": "Ryba",
+    "image": "/animals/fish.png"
+  },
+  {
+    "english": "Flamingo",
+    "polish": "Flaming",
+    "image": "/animals/flamingo.png"
+  },
+  {
+    "english": "Horse",
+    "polish": "Koń",
+    "image": "/animals/horse.png"
+  },
+  {
+    "english": "Lizard",
+    "polish": "Jaszczurka",
+    "image": "/animals/lizard.png"
+  },
+  {
+    "english": "Monkey",
+    "polish": "Małpa",
+    "image": "/animals/monkey.png"
+  },
+  {
+    "english": "Mouse",
+    "polish": "Mysz",
+    "image": "/animals/mouse.png"
+  },
+  {
+    "english": "Penguin",
+    "polish": "Pingwin",
+    "image": "/animals/penguin.png"
+  },
+  {
+    "english": "Pig",
+    "polish": "Świnia",
+    "image": "/animals/pig.png"
+  },
+  {
+    "english": "Rabbit",
+    "polish": "Królik",
+    "image": "/animals/rabbit.png"
+  },
+  {
+    "english": "Snake",
+    "polish": "Wąż",
+    "image": "/animals/snake.png"
+  },
+  {
+    "english": "Spider",
+    "polish": "Pająk",
+    "image": "/animals/spider.png"
+  },
+  {
+    "english": "Stag",
+    "polish": "Jeleń",
+    "image": "/animals/stag.png"
+  }
+]
