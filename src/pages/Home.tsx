@@ -5,7 +5,6 @@ import colours from '../data/colours.json';
 function Home() {
   return (
     <main className="container mt-5">
-
       <Row>
         {colours.map((colour) => {
           return (
