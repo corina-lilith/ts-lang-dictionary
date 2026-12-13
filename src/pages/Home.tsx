@@ -1,6 +1,7 @@
 import '../App.css';
-import { Card, Row, Col } from 'react-bootstrap';
+import { Row, Col } from 'react-bootstrap';
 import colours from '../data/colours.json';
+import WordCard from '../components/WordCard';
 
 function Home() {
   return (
@@ -16,21 +17,15 @@ function Home() {
               lg={4}
               className="mb-4"
             >
-              <Card className="h-100">
-                <Card.Img
-                  variant="top"
-                  src={colour.image}
-                />
-                <Card.Body>
-                  <Card.Title>{colour.english}</Card.Title>
-                  <Card.Text>{colour.polish}</Card.Text>
-                </Card.Body>
-              </Card>
+              <WordCard
+                english={colour.english}
+                polish={colour.polish}
+                image={colour.image}
+              />
             </Col>
           );
         })}
       </Row>
-
     </main>
   );
 }
