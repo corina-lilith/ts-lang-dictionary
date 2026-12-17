@@ -11,3 +11,5 @@ This project is a port of my original Quasar/Vue.js Polish learning website to R
   - Rather than making the standard component's props optional to accommodate both data structures, I created a dedicated component with its own required props.
   - This keeps the components focused on their intended purpose and allows TypeScript to help catch missing or incorrectly supplied data.
 
+NOTE: This will allow for future development where I can add more languages such as Italian, Spanish, or even French where the masc/fem words are more common.
+
