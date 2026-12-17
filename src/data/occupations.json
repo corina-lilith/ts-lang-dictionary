@@ -1,122 +1,122 @@
 [
   {
     "english": "Accountant",
-    "MPolish": "Księgowy",
-    "FPolish": "Księgowka",
+    "Mpolish": "Księgowy",
+    "Fpolish": "Księgowka",
     "image": "/occupations/accountant.png"
   },
   {
     "english": "Artist",
-    "MPolish": "Artysta",
-    "FPolish": "Artystka",
+    "Mpolish": "Artysta",
+    "Fpolish": "Artystka",
     "image": "/occupations/artist.png"
   },
   {
     "english": "Author",
-    "MPolish": "Autor",
-    "FPolish": "Autorka",
+    "Mpolish": "Autor",
+    "Fpolish": "Autorka",
     "image": "/occupations/author.png"
   },
   {
     "english": "Baker",
-    "MPolish": "Piekarz",
-    "FPolish": "Piekkarka",
+    "Mpolish": "Piekarz",
+    "Fpolish": "Piekkarka",
     "image": "/occupations/baker.png"
   },
   {
     "english": "Barman",
-    "MPolish": "Barman",
-    "FPolish": "Barmanka",
+    "Mpolish": "Barman",
+    "Fpolish": "Barmanka",
     "image": "/occupations/barman.png"
   },
   {
     "english": "Cab Driver",
-    "MPolish": "Taksówkarz",
-    "FPolish": "Taksówkarz",
+    "Mpolish": "Taksówkarz",
+    "Fpolish": "Taksówkarz",
     "image": "/occupations/cabDriver.png"
   },
   {
     "english": "Chef",
-    "MPolish": "Szef Kuchni",
-    "FPolish": "Szef Kuchni",
+    "Mpolish": "Szef Kuchni",
+    "Fpolish": "Szef Kuchni",
     "image": "/occupations/chef.png"
   },
   {
     "english": "Dentist",
-    "MPolish": "Dentysta",
-    "FPolish": "Dentystka",
+    "Mpolish": "Dentysta",
+    "Fpolish": "Dentystka",
     "image": "/occupations/dentist.png"
   },
   {
     "english": "Fire Fighter",
-    "MPolish": "Strażak",
-    "FPolish": "Strażak",
+    "Mpolish": "Strażak",
+    "Fpolish": "Strażak",
     "image": "/occupations/firefighter.png"
   },
   {
     "english": "Hairdresser",
-    "MPolish": "Fryzjer",
-    "FPolish": "Fryzjerka",
+    "Mpolish": "Fryzjer",
+    "Fpolish": "Fryzjerka",
     "image": "/occupations/hairdresser.png"
   },
   {
     "english": "Janitor",
-    "MPolish": "Dozorca",
-    "FPolish": "Dozorczyni",
+    "Mpolish": "Dozorca",
+    "Fpolish": "Dozorczyni",
     "image": "/occupations/janitor.png"
   },
   {
     "english": "Journalist",
-    "MPolish": "Dziennikarz",
-    "FPolish": "Dziennikarka",
+    "Mpolish": "Dziennikarz",
+    "Fpolish": "Dziennikarka",
     "image": "/occupations/journalist.png"
   },
   {
     "english": "Lawyer",
-    "MPolish": "Prawnik",
-    "FPolish": "Prawnik",
+    "Mpolish": "Prawnik",
+    "Fpolish": "Prawnik",
     "image": "/occupations/lawyer.png"
   },
   {
     "english": "Nurse",
-    "MPolish": "Pielęgniarz",
-    "FPolish": "Pielęgniarka",
+    "Mpolish": "Pielęgniarz",
+    "Fpolish": "Pielęgniarka",
     "image": "/occupations/nurse.png"
   },
   {
     "english": "Painter",
-    "MPolish": "Malarz",
-    "FPolish": "Malarka",
+    "Mpolish": "Malarz",
+    "Fpolish": "Malarka",
     "image": "/occupations/painter.png"
   },
   {
     "english": "Programmer",
-    "MPolish": "Programista",
-    "FPolish": "Programistka",
+    "Mpolish": "Programista",
+    "Fpolish": "Programistka",
     "image": "/occupations/programmer.png"
   },
   {
     "english": "Police Officer",
-    "MPolish": "Policjant",
-    "FPolish": "Policjantka",
+    "Mpolish": "Policjant",
+    "Fpolish": "Policjantka",
     "image": "/occupations/policeOfficer.png"
   },
   {
     "english": "Retired",
-    "MPolish": "Emeryt",
-    "FPolish": "Emerytka",
+    "Mpolish": "Emeryt",
+    "Fpolish": "Emerytka",
     "image": "/occupations/retired.png"
   },
   {
     "english": "Teacher",
-    "MPolish": "Nauczyciel",
-    "FPolish": "Nauczycielka",
+    "Mpolish": "Nauczyciel",
+    "Fpolish": "Nauczycielka",
     "image": "/occupations/teacher.png"
   },
   {
     "english": "Veterinarian",
-    "MPolish": "Weterynarz",
-    "FPolish": "Weterynarz",
+    "Mpolish": "Weterynarz",
+    "Fpolish": "Weterynarz",
     "image": "/occupations/veterinarian.png"
   }
 ]

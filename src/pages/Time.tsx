@@ -1,32 +1,24 @@
 import '../App.css';
-import { Card, Row, Col } from 'react-bootstrap';
 import time from '../data/timeHome.json';
+import WordCard from '../components/WordCard';
+import WordGrid from '../components/WordGrid';
 
 function Time() {
   return (
     <main className="container mt-5">
-      <Row>
+      <WordGrid>
         {time.map((time) => {
           return (
-            <Col
+            <WordCard
               key={time.english}
-              xs={12}
-              sm={6}
-              md={4}
-              lg={4}
-              className="mb-4"
-            >
-              <Card className="h-100 center-text">
-                <Card.Img variant="top" src={time.image} />
-                <Card.Body>
-                  <Card.Text>{time.english}</Card.Text>
-                  <Card.Text>{time.polish}</Card.Text>
-                </Card.Body>
-              </Card>
-            </Col>
+              english={time.english}
+              polish={time.polish}
+              image={time.image}
+
+            />
           );
         })}
-      </Row>
+      </WordGrid>
     </main>
   )
 
