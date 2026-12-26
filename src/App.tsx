@@ -7,8 +7,10 @@ import Alphabet from '../src/pages/Alphabet.tsx';
 import Animals from "../src/pages/Animals.tsx"
 import Colours from '../src/pages/Colours.tsx';
 import Drinks from '../src/pages/Drinks.tsx';
-import Occupations from "../src/pages/Occupations.tsx"
-import Time from "../src/pages/Time.tsx"
+import Hobbies from '../src/pages/Hobbies.tsx';
+import Months from '../src/pages/Months.tsx';
+import Occupations from "../src/pages/Occupations.tsx";
+import Time from "../src/pages/Time.tsx";
 
 function App() {
   return (
@@ -20,6 +22,8 @@ function App() {
           <Route path="/animals" element={<Animals />} />
           <Route path="/colours" element={<Colours />} />
           <Route path="/drinks" element={<Drinks />} />
+          <Route path="/hobbies" element={<Hobbies />} />
+          <Route path="/months" element={<Months />} />
           <Route path="/occupations" element={<Occupations />} />
           <Route path="/time" element={<Time />} />
         </Route>
