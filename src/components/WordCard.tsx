@@ -1,4 +1,4 @@
-import { Card } from 'react-bootstrap';
+import { Card, Row, Col } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
 
 type WordCardProps = {
@@ -15,9 +15,15 @@ function WordCard({ link, english, polish, image }: WordCardProps) {
         variant="top"
         src={image}
       />
-      <Card.Body>
-        <Card.Title>{english}</Card.Title>
-        <Card.Text>{polish}</Card.Text>
+      <Card.Body className="card-title">
+        <Row>
+          <Col>
+            <Card.Text>{english}</Card.Text>
+          </Col>
+          <Col>
+            <Card.Text>{polish}</Card.Text>
+          </Col>
+        </Row>
       </Card.Body>
     </Card>
   );
