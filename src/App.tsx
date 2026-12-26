@@ -4,6 +4,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Layout from './components/Layout';
 import Home from '../src/pages/Home.tsx';
 import Animals from "../src/pages/Animals.tsx"
+import Colours from '../src/pages/Colours.tsx';
 import Occupations from "../src/pages/Occupations.tsx"
 import Time from "../src/pages/Time.tsx"
 
@@ -14,6 +15,7 @@ function App() {
         <Route element={<Layout />}>
           <Route path="/" element={<Home />} />
           <Route path="/animals" element={<Animals />} />
+          <Route path="colours" element={<Colours />} />
           <Route path="/occupations" element={<Occupations />} />
           <Route path="/time" element={<Time />} />
         </Route>

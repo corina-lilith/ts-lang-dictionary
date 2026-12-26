@@ -21,3 +21,7 @@ body,
   flex-direction: column;
 }
 
+.word-card-link {
+  text-decoration: none;
+  color: inherit;
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "english": "Alphabet",
+    "polish": "Alfabet",
+    "image": "/home/alphabet.png",
+    "link": "/alphabet"
+  },
+  {
+    "english": "Animals",
+    "polish": "Zwierzę",
+    "image": "/home/animals.png",
+    "link": "/animals"
+  },
+  {
+    "english": "Colours",
+    "polish": "Kolory",
+    "image": "/home/colours.png",
+    "link": "/colours"
+  },
+  {
+    "english": "Drinks",
+    "polish": "Napoje",
+    "image": "/home/drinks.png",
+    "link": "/drinks"
+  },
+  {
+    "english": "Food",
+    "polish": "Jedzenie",
+    "image": "/home/food.png",
+    "link": "/food"
+  },
+  {
+    "english": "Hobbies",
+    "polish": "Zainteresowania",
+    "image": "/home/hobbies.png",
+    "link": "/hobbies"
+  },
+  {
+    "english": "Numbers",
+    "polish": "Liczby",
+    "image": "/home/numbers.png",
+    "link": "/numbers"
+  },
+  {
+    "english": "Occupations",
+    "polish": "Zawody",
+    "image": "/home/occupations.png",
+    "link": "/occupations"
+  },
+  {
+    "english": "People",
+    "polish": "Ludzie",
+    "image": "/home/people.png",
+    "link": "/people"
+  },
+  {
+    "english": "Time",
+    "polish": "Czas",
+    "image": "/home/time.png",
+    "link": "/timeHome"
+  },
+  {
+    "english": "Transport",
+    "polish": "Transport",
+    "image": "/home/transport.png",
+    "link": "/transport"
+  },
+  {
+    "english": "Verbs",
+    "polish": "Czasowniki",
+    "image": "/home/verbs.png",
+    "link": "/verbs"
+  },
+  {
+    "english": "Weather",
+    "polish": "Pogoda",
+    "image": "/home/weather.png",
+    "link": "/weather"
+  }
+]

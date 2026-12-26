@@ -5,6 +5,7 @@ type GenderedWordCardProps = {
   Mpolish: string;
   Fpolish: string;
   image: string;
+  link?: string;
 }
 
 function GenderedWordCard({ english, Mpolish, Fpolish, image }: GenderedWordCardProps) {

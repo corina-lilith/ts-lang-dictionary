@@ -1,19 +1,20 @@
 import '../App.css';
-import colours from '../data/colours.json';
+import home from '../data/home.json';
 import WordCard from '../components/WordCard';
-import WordGrid from "../components/WordGrid";
+import WordGrid from '../components/WordGrid';
 
-function Home() {
+function HomePage() {
   return (
     <main className="container mt-5">
       <WordGrid>
-        {colours.map((colour) => {
+        {home.map((home) => {
           return (
             <WordCard
-              key={colour.english}
-              english={colour.english}
-              polish={colour.polish}
-              image={colour.image}
+              key={home.english}
+              english={home.english}
+              polish={home.polish}
+              image={home.image}
+              link={home.link}
             />
           );
         })}
@@ -22,4 +23,4 @@ function Home() {
   );
 }
 
-export default Home;
+export default HomePage
