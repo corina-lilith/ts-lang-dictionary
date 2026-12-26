@@ -9,7 +9,6 @@ function Animals() {
       <WordGrid>
         {animals.map((animal) => {
           return (
-
             <WordCard
               key={animal.english}
               english={animal.english}
