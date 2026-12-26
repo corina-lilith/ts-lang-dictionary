@@ -15,8 +15,8 @@ function Alphabet() {
       <tbody>
         {alphabet.map((item) => (
           <tr key={item.letter}>
-            <td>{item.letter}</td>
-            <td>{item.tips}</td>
+            <td scope="col">{item.letter}</td>
+            <td scope="col">{item.tips}</td>
           </tr>
         ))}
       </tbody>
