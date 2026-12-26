@@ -1,0 +1,47 @@
+[
+  {
+    "english": "Beer",
+    "polish": "Piwo",
+    "image": "/drinks/beer.png"
+  },
+  {
+    "english": "Coffee",
+    "polish": "Kawa",
+    "image": "/drinks/coffee.png"
+  },
+  {
+    "english": "Cola",
+    "polish": "Cola",
+    "image": "/drinks/cola.png"
+  },
+  {
+    "english": "Juice",
+    "polish": "Sok",
+    "image": "/drinks/juice.png"
+  },
+  {
+    "english": "Cocktail",
+    "polish": "koktajl",
+    "image": "/drinks/cocktail.png"
+  },
+  {
+    "english": "Tea",
+    "polish": "Herbata",
+    "image": "/drinks/tea.png"
+  },
+  {
+    "english": "Vodka",
+    "polish": "Wódka",
+    "image": "/drinks/vodka.png"
+  },
+  {
+    "english": "Water",
+    "polish": "Woda",
+    "image": "/drinks/water.png"
+  },
+  {
+    "english": "Wine",
+    "polish": "Wino",
+    "image": "/drinks/wine.png"
+  }
+]

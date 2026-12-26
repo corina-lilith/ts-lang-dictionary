@@ -1,0 +1,32 @@
+[
+  {
+    "english": "Butter",
+    "polish": "Masło",
+    "image": "/food/dairy/butter.png"
+  },
+  {
+    "english": "Cheese",
+    "polish": "Ser",
+    "image": "/food/dairy/cheese.png"
+  },
+  {
+    "english": "Cream",
+    "polish": "Krem",
+    "image": "/food/dairy/cream.png"
+  },
+  {
+    "english": "Milk",
+    "polish": "Mleko",
+    "image": "/food/dairy/milk.png"
+  },
+  {
+    "english": "Sour Cream",
+    "polish": "Kwaśna śmietana",
+    "image": "/food/dairy/sour_cream.png"
+  },
+  {
+    "english": "Yougurt",
+    "polish": "Jogurt",
+    "image": "/food/dairy/yogurt.png"
+  }
+]

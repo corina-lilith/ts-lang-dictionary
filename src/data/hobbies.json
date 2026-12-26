@@ -1,0 +1,92 @@
+[
+  {
+    "english": "Basketball",
+    "polish": "Koszykówka",
+    "image": "/hobbies/basketball.png"
+  },
+  {
+    "english": "Cook",
+    "polish": "Gotować",
+    "image": "/hobbies/cook.png"
+  },
+  {
+    "english": "Dance",
+    "polish": "Taniec",
+    "image": "/hobbies/dance.png"
+  },
+  {
+    "english": "Football",
+    "polish": "Piłka Nożna",
+    "image": "/hobbies/football.png"
+  },
+  {
+    "english": "Gym",
+    "polish": "Siłownia",
+    "image": "/hobbies/gym.png"
+  },
+  {
+    "english": "Gymnastics",
+    "polish": "Gimnastyka",
+    "image": "/hobbies/gymnastics.png"
+  },
+  {
+    "english": "Hiking",
+    "polish": "Wędrówki",
+    "image": "/hobbies/hiking.png"
+  },
+  {
+    "english": "Knitting",
+    "polish": "Robienie Na Drutach",
+    "image": "/hobbies/knitting.png"
+  },
+  {
+    "english": "Netball",
+    "polish": "Siatkówka",
+    "image": "/hobbies/netball.png"
+  },
+  {
+    "english": "Painting",
+    "polish": "Obraz",
+    "image": "/hobbies/painting.png"
+  },
+  {
+    "english": "Photography",
+    "polish": "Fotografia",
+    "image": "/hobbies/photography.png"
+  },
+  {
+    "english": "Reading",
+    "polish": "Czytanie",
+    "image": "/hobbies/reading.png"
+  },
+  {
+    "english": "Shopping",
+    "polish": "Zakupy",
+    "image": "/hobbies/shopping.png"
+  },
+  {
+    "english": "Sing",
+    "polish": "Śpiewać",
+    "image": "/hobbies/sing.png"
+  },
+  {
+    "english": "Skiing",
+    "polish": "Narciarstwo",
+    "image": "/transport/skis.png"
+  },
+  {
+    "english": "Soccer",
+    "polish": "Piłka Nożna",
+    "image": "/hobbies/soccer.png"
+  },
+  {
+    "english": "Swimming",
+    "polish": "Pływanie",
+    "image": "/hobbies/swimming.png"
+  },
+  {
+    "english": "Walking",
+    "polish": "Pieszy",
+    "image": "/transport/walk.png"
+  }
+]

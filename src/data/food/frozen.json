@@ -1,0 +1,32 @@
+[
+  {
+    "english": "Chips",
+    "polish": "Frytki",
+    "image": "/food/frozen/fries.png"
+  },
+  {
+    "english": "Frozen Fish",
+    "polish": "Mrożona ryba",
+    "image": "/food/frozen/fish.png"
+  },
+  {
+    "english": "Frozen Pies",
+    "polish": "Mrożone Ciasta",
+    "image": "/food/frozen/pie.png"
+  },
+  {
+    "english": "Frozen Vegetables",
+    "polish": "Mrożone Warzywa",
+    "image": "/food/frozen/vegetables.png"
+  },
+  {
+    "english": "Ice",
+    "polish": "Lód",
+    "image": "/food/frozen/ice.png"
+  },
+  {
+    "english": "Icecream",
+    "polish": "Lody",
+    "image": "/food/sweets/icecream.png"
+  }
+]

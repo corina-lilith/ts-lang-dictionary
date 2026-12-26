@@ -1,0 +1,32 @@
+[
+  {
+    "english": "Barley",
+    "polish": "Jęczmień",
+    "image": "/food/grains/barley.png"
+  },
+  {
+    "english": "Buckwheat",
+    "polish": "Gryka",
+    "image": "/food/grains/buckwheat.png"
+  },
+  {
+    "english": "Corn",
+    "polish": "Kukurydza",
+    "image": "/food/grains/corn.png"
+  },
+  {
+    "english": "Oats",
+    "polish": "Owies",
+    "image": "/food/grains/oats.png"
+  },
+  {
+    "english": "Rice",
+    "polish": "Ryż",
+    "image": "/food/grains/rice.png"
+  },
+  {
+    "english": "Wheat",
+    "polish": "Pszenica",
+    "image": "/food/grains/wheat.png"
+  }
+]

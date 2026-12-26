@@ -1,0 +1,47 @@
+[
+  {
+    "english": "Baguette",
+    "polish": "Bagietka",
+    "image": "/food/breads/baguette.png"
+  },
+  {
+    "english": "Banana Bread",
+    "polish": "Bananowy Chleb",
+    "image": "/food/breads/banana-bread.png"
+  },
+  {
+    "english": "Bread Roll",
+    "polish": "Bułka",
+    "image": "/food/breads/breadroll.png"
+  },
+  {
+    "english": "Loaf",
+    "polish": "Bochenek",
+    "image": "/food/breads/loaf.png"
+  },
+  {
+    "english": "Multigrain",
+    "polish": "Chleb Pełnoziarnisty",
+    "image": "/food/breads/multigrain.png"
+  },
+  {
+    "english": "Pancakes",
+    "polish": "Naleśniki",
+    "image": "/food/breads/pancakes.png"
+  },
+  {
+    "english": "Pita",
+    "polish": "Pita",
+    "image": "/food/breads/pita.png"
+  },
+  {
+    "english": "Rye",
+    "polish": "Żyto",
+    "image": "/food/breads/rye.png"
+  },
+  {
+    "english": "Sourdough",
+    "polish": "Zakwas",
+    "image": "/food/breads/sourdough.png"
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "title": "To be = Być",
+    "ja": "(ja) jestem",
+    "ty": "(ty) jesteś",
+    "on": "(on, ona, ono) jest",
+    "my": "(my) jesteśmy",
+    "wy": "(wy) jesteście",
+    "oni": "(oni, one) są"
+  },
+  {
+    "title": "To have = Mieć",
+    "ja": "(ja) mam",
+    "ty": "(ty) masz",
+    "on": "(on, ona, ono) ma",
+    "my": "(my) mamy",
+    "wy": "(wy) macie",
+    "oni": "(oni, one) mają"
+  },
+  {
+    "title": "To do/to make = Robić",
+    "ja": "(ja) robię",
+    "ty": "(ty) robisz",
+    "on": "(on, ona, ono) robi",
+    "my": "(my) robimy",
+    "wy": "(wy) robicie",
+    "oni": "(oni, one) robią"
+  },
+  {
+    "title": "To know = znać",
+    "ja": "(ja) znam",
+    "ty": "(ty) znasz",
+    "on": "(on, ona, ono) zna",
+    "my": "(my) znamy",
+    "wy": "(wy) znacie",
+    "oni": "(oni, one) znają"
+  },
+  {
+    "title": "Can/may = Móc",
+    "ja": "(ja) mogę",
+    "ty": "możesz",
+    "on": "(on, ona, ono) może",
+    "my": "(my) możemy",
+    "wy": "(wy) możecie",
+    "oni": "(oni, one) mogą"
+  },
+  {
+    "title": "To say/to speak = Mówić",
+    "ja": "(ja) mówię",
+    "ty": "(ty) mówisz",
+    "on": "(on, ona, ono) mówi",
+    "my": "(my) mówimy",
+    "wy": "(wy) mówicie",
+    "oni": "(oni, one) mówią"
+  },
+  {
+    "title": "To live” = Mieszkać",
+    "ja": "(ja) mieszkam",
+    "ty": "(ty) mieszkasz",
+    "on": "(on, ona, ono) mieszka",
+    "my": "(my) mieszkamy",
+    "wy": "(wy) mieszkacie",
+    "oni": "(oni, one) mieszkają"
+  },
+  {
+    "title": "To want = Chcieć",
+    "ja": "(ja) chcę",
+    "ty": "(ty) chcesz",
+    "on": "(on, ona, ono) chce",
+    "my": "(my) chcemy",
+    "wy": "(wy) chcecie",
+    "oni": "(oni, one) chcą"
+  },
+  {
+    "title": "To like = Lubić ",
+    "ja": "(ja) lubię",
+    "ty": "(ty) lubisz",
+    "on": "(on, ona, ono) lubi",
+    "my": "(my) lubimy",
+    "wy": "(wy) lubicie",
+    "oni": "(oni, one) lubią"
+  },
+  {
+    "title": "To go = Iść",
+    "ja": "(ja) idę",
+    "ty": "(ty) idziesz",
+    "on": "(on, ona, ono) idzie",
+    "my": "(my) idziemy",
+    "wy": "(wy) idziecie",
+    "oni": "(oni, one) idą"
+  },
+  {
+    "title": "To prefer = Woleć ",
+    "ja": "(ja) wolę",
+    "ty": "(ty) wolisz",
+    "on": "(on, ona, ono) woli",
+    "my": "(my) wolimy",
+    "wy": "(wy) wolicie",
+    "oni": "(oni, one) wolą"
+  },
+  {
+    "title": "To eat = Jeść",
+    "ja": "(ja) jem",
+    "ty": "(ty) jesz",
+    "on": "(on, ona, ono) je",
+    "my": "(my) jemy",
+    "wy": "(wy) jecie",
+    "oni": "(oni, one) jedzą"
+  },
+  {
+    "title": "To drink = Napić się",
+    "ja": "(ja) się napiję",
+    "ty": "(ty) się napijesz",
+    "on": "(on, ona, ono) się napije",
+    "my": "(my) się napijemy",
+    "wy": "(wy) się napijecie",
+    "oni": "(oni, one) się napiją"
+  },
+  {
+    "title": "To go” (by a vehicle)",
+    "ja": "(ja) jadę",
+    "ty": "(ty) jedziesz",
+    "on": "(on, ona, ono) jedzie",
+    "my": "(my) jedziemy",
+    "wy": "(wy) jedziecie",
+    "oni": "(oni, one) jadą"
+  }
+]

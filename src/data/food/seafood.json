@@ -1,0 +1,37 @@
+[
+  {
+    "english": "Crab",
+    "polish": "Krab",
+    "image": "/food/seafood/crab.png"
+  },
+  {
+    "english": "Fish",
+    "polish": "Ryba",
+    "image": "/food/seafood/fish.png"
+  },
+  {
+    "english": "Lobster",
+    "polish": "Homar",
+    "image": "/food/seafood/lobster.png"
+  },
+  {
+    "english": "Octopus",
+    "polish": "Ośmiornica",
+    "image": "/food/seafood/octopus.png"
+  },
+  {
+    "english": "Oyster",
+    "polish": "Ostrygi",
+    "image": "/food/seafood/oyster.png"
+  },
+  {
+    "english": "Prawns",
+    "polish": "Krewetki",
+    "image": "/food/seafood/prawns.png"
+  },
+  {
+    "english": "Squid",
+    "polish": "Kałamarnica",
+    "image": "/food/seafood/squid.png"
+  }
+]
