@@ -22,4 +22,4 @@ function Colours() {
   );
 }
 
-export default Colours
+export default Colours;
