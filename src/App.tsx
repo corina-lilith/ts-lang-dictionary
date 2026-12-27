@@ -11,6 +11,7 @@ import Hobbies from '../src/pages/Hobbies.tsx';
 import Months from '../src/pages/Months.tsx';
 import Numbers from '../src/pages/Numbers.tsx';
 import Occupations from "../src/pages/Occupations.tsx";
+import People from "../src/pages/People";
 import Time from "../src/pages/Time.tsx";
 
 function App() {
@@ -27,6 +28,7 @@ function App() {
           <Route path="/months" element={<Months />} />
           <Route path="/numbers" element={<Numbers />} />
           <Route path="/occupations" element={<Occupations />} />
+          <Route path="/people" element={<People />} />
           <Route path="/time" element={<Time />} />
         </Route>
       </Routes>
