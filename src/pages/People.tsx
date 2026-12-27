@@ -16,7 +16,7 @@ function People() {
               image={people.image}
 
             />
-          )
+          );
         })}
       </WordGrid>
     </main>

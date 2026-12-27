@@ -13,6 +13,7 @@ import Numbers from '../src/pages/Numbers.tsx';
 import Occupations from "../src/pages/Occupations.tsx";
 import People from "../src/pages/People";
 import Time from "../src/pages/Time.tsx";
+import Transport from "../src/pages/Transport.tsx";
 
 function App() {
   return (
@@ -30,6 +31,7 @@ function App() {
           <Route path="/occupations" element={<Occupations />} />
           <Route path="/people" element={<People />} />
           <Route path="/time" element={<Time />} />
+          <Route path="/transport" element={<Transport />} />
         </Route>
       </Routes>
     </BrowserRouter>
