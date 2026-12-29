@@ -12,8 +12,8 @@ function Occupations() {
             <GenderedWordCard
               key={occupation.english}
               english={occupation.english}
-              Mpolish={occupation.Mpolish}
-              Fpolish={occupation.Fpolish}
+              Mpolish={occupation.MPolish}
+              Fpolish={occupation.FPolish}
               image={occupation.image}
             />
           );
