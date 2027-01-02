@@ -1,5 +1,5 @@
-import WordCard from '../../components/WordCard';
-import WordGrid from '../../components/WordGrid';
+import WordCard from './WordCard';
+import WordGrid from './WordGrid';
 
 type FoodWord = {
   english: string;
