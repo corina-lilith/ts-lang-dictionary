@@ -22,7 +22,8 @@ const foods = {
   sweets: Sweets
 }
 
-type FoodCategoryKey = keyof typeof foods;
+type Foods = typeof foods;
+type FoodCategoryKey = keyof Foods;
 
 function isFoodCategoryKey(category: string): category is FoodCategoryKey {
   return Object.prototype.hasOwnProperty.call(foods, category)
